@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nido AC Port of Spain</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Utility Bar (Includes Social IG/FB & 3-Language Selector) -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-links">
+        <a href="#">Club América</a>
+        <a href="#">Nido Águila</a>
+        <a href="#" data-en="Nido Tournaments" data-es="Torneos Nido" data-fr="Tournois Nido">Nido Tournaments</a>
+      </div>
+      <div class="top-actions">
+        <span data-en="Follow Us:" data-es="Síguenos:" data-fr="Suivez-nous :">Follow Us:</span>
+        <a href="https://instagram.com" target="_blank" class="social-pill">IG</a>
+        <a href="https://facebook.com" target="_blank" class="social-pill">FB</a>
+
+        <!-- 3-Language Selector -->
+        <select id="lang-select" class="lang-btn" aria-label="Select Language">
+          <option value="en" selected>English</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header & 7-Item Navigation -->
+  <header class="main-header">
+    <div class="container nav-inner">
+      <!-- Temporary Logo Placeholder -->
+      <a href="#home" class="logo-placeholder">
+        <span class="logo-badge">NIDO</span>
+        <span class="logo-text">NIDO <strong>AC PORT OF SPAIN</strong></span>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="#home" data-en="Home" data-es="Inicio" data-fr="Accueil">Home</a>
+        <a href="#about" data-en="About Us" data-es="Sobre Nosotros" data-fr="À Propos">About Us</a>
+
+        <!-- 3. Who Dropdown -->
+        <div class="dropdown">
+          <a href="#who" data-en="Who ▾" data-es="Quiénes Somos ▾" data-fr="Qui Sommes-Nous ▾">Who ▾</a>
+          <div class="dropdown-content">
+            <a href="#directors" data-en="Directors" data-es="Directivos" data-fr="Directeurs">Directors</a>
+            <a href="#admin" data-en="Admin" data-es="Administración" data-fr="Administration">Admin</a>
+            <a href="#coaches" data-en="Coaches" data-es="Entrenadores" data-fr="Entraîneurs">Coaches</a>
+          </div>
+        </div>
+
+        <!-- 4. Schedules Dropdown -->
+        <div class="dropdown">
+          <a href="#schedules" data-en="Schedules ▾" data-es="Horarios ▾" data-fr="Horaires ▾">Schedules ▾</a>
+          <div class="dropdown-content">
+            <a href="#schedules" data-tab="terms" data-en="Terms" data-es="Ciclos" data-fr="Trimestres">Terms</a>
+            <a href="#schedules" data-tab="camps" data-en="Camps" data-es="Campamentos" data-fr="Stages">Camps</a>
+            <a href="#schedules" data-tab="tours" data-en="Tours" data-es="Giras" data-fr="Tournées">Tours</a>
+          </div>
+        </div>
+
+        <a href="#social" data-en="Social" data-es="Redes" data-fr="Réseaux">Social</a>
+        <a href="#join" data-en="Join the Club" data-es="Únete al Club" data-fr="Rejoindre le Club">Join the Club</a>
+        <a href="#partners" data-en="Partners" data-es="Patrocinadores" data-fr="Partenaires">Partners</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 1. HOME (Hero Section) -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <p class="hero-subtitle"
+         data-en="OFFICIAL YOUTH DEVELOPMENT ACADEMY"
+         data-es="ACADEMIA OFICIAL DE DESARROLLO JUVENIL"
+         data-fr="ACADÉMIE OFFICIELLE DE DÉVELOPPEMENT DES JEUNES">
+        OFFICIAL YOUTH DEVELOPMENT ACADEMY
+      </p>
+      <h1>NIDO AC PORT OF SPAIN</h1>
+      <p class="hero-desc"
+         data-en="Developing players on and off the field through the official Club América methodology, standards, and values."
+         data-es="Desarrollando jugadores dentro y fuera de la cancha a través de la metodología, estándares y valores oficiales del Club América."
+         data-fr="Développer les joueurs sur et en dehors du terrain grâce à la méthodologie, aux normes et aux valeurs officielles du Club América.">
+        Developing players on and off the field through the official Club América methodology, standards, and values.
+      </p>
+      <a href="#join" class="btn btn-red"
+         data-en="Join the Club"
+         data-es="Únete al Club"
+         data-fr="Rejoindre le Club">
+        Join the Club
+      </a>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT US -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title" data-en="About Us" data-es="Sobre Nosotros" data-fr="À Propos de Nous">About Us</h2>
+      <p class="lead-text"
+         data-en="Nido AC Port of Spain is an official youth development academy proudly representing Club América. We combine professional coaching with official methodology to build discipline, teamwork, and a pathway to higher-level competition."
+         data-es="Nido AC Port of Spain es una academia oficial de desarrollo juvenil que representa con orgullo al Club América. Combinamos entrenamiento profesional con la metodología oficial para fomentar la disciplina, el trabajo en equipo y un camino hacia la competencia de alto nivel."
+         data-fr="Nido AC Port of Spain est une académie officielle de développement des jeunes représentant fièrement le Club América. Nous combinons un encadrement professionnel avec la méthodologie officielle pour développer la discipline, l'esprit d'équipe et une voie vers la compétition de haut niveau.">
+        Nido AC Port of Spain is an official youth development academy proudly representing Club América. 
+        We combine professional coaching with official methodology to build discipline, teamwork, and a pathway to higher-level competition.
+      </p>
+    </div>
+  </section>
+
+  <!-- 3. WHO (Directors, Admin, Coaches) -->
+  <section class="section bg-light" id="who">
+    <div class="container">
+      <h2 class="section-title" data-en="Who We Are" data-es="Quiénes Somos" data-fr="Qui Sommes-Nous">Who We Are</h2>
+      <p class="section-subtitle"
+         data-en="Meet the leadership, administration, and technical staff guiding our players."
+         data-es="Conoce al equipo directivo, administrativo y técnico que guía a nuestros jugadores."
+         data-fr="Rencontrez la direction, l'administration et le staff technique qui guident nos joueurs.">
+        Meet the leadership, administration, and technical staff guiding our players.
+      </p>
+
+      <div class="three-col-grid">
+        <div class="info-card" id="directors">
+          <h3 data-en="Directors" data-es="Directivos" data-fr="Directeurs">Directors</h3>
+          <p><strong>[Director Name]</strong> – <span data-en="Academy Director" data-es="Director de la Academia" data-fr="Directeur de l'Académie">Academy Director</span></p>
+          <p class="muted"
+             data-en="Oversees Club América methodology alignment, technical vision, and player development standards."
+             data-es="Supervisa la alineación con la metodología del Club América, la visión técnica y los estándares de desarrollo."
+             data-fr="Supervise l'alignement avec la méthodologie du Club América, la vision technique et les normes de développement.">
+            Oversees Club América methodology alignment, technical vision, and player development standards.
+          </p>
+        </div>
+
+        <div class="info-card" id="admin">
+          <h3 data-en="Admin" data-es="Administración" data-fr="Administration">Admin</h3>
+          <p><strong>[Admin Name]</strong> – <span data-en="Club Administrator" data-es="Administrador del Club" data-fr="Administrateur du Club">Club Administrator</span></p>
+          <p class="muted"
+             data-en="Handles registrations, team logistics, communications, and parent support."
+             data-es="Gestiona inscripciones, logística de equipos, comunicaciones y atención a padres."
+             data-fr="Gère les inscriptions, la logistique des équipes, les communications et l'accompagnement des parents.">
+            Handles registrations, team logistics, communications, and parent support.
+          </p>
+        </div>
+
+        <div class="info-card" id="coaches">
+          <h3 data-en="Coaches" data-es="Entrenadores" data-fr="Entraîneurs">Coaches</h3>
+          <p><strong data-en="Licensed Technical Staff" data-es="Cuerpo Técnico Certificado" data-fr="Staff Technique Diplômé">Licensed Technical Staff</strong></p>
+          <p class="muted"
+             data-en="Certified youth coaches dedicated to age-appropriate tactical, technical, and physical training."
+             data-es="Entrenadores juveniles certificados dedicados al desarrollo táctico, técnico y físico según cada edad."
+             data-fr="Entraîneurs de jeunes certifiés dédiés à l'entraînement tactique, technique et physique adapté à chaque âge.">
+            Certified youth coaches dedicated to age-appropriate tactical, technical, and physical training.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SCHEDULES (Interactive Tabs: Terms, Camps, Tours) -->
+  <section class="section" id="schedules">
+    <div class="container">
+      <h2 class="section-title" data-en="Schedules" data-es="Horarios" data-fr="Horaires">Schedules</h2>
+      <p class="section-subtitle"
+         data-en="Explore our upcoming training terms, seasonal camps, and international/regional tours."
+         data-es="Explora nuestros próximos ciclos de entrenamiento, campamentos de temporada y giras internacionales/regionales."
+         data-fr="Découvrez nos prochains trimestres d'entraînement, stages saisonniers et tournées internationales/régionales.">
+        Explore our upcoming training terms, seasonal camps, and international/regional tours.
+      </p>
+
+      <!-- Tab Buttons -->
+      <div class="tabs-bar">
+        <button class="tab-btn active" data-target="terms" data-en="a. Terms" data-es="a. Ciclos" data-fr="a. Trimestres">a. Terms</button>
+        <button class="tab-btn" data-target="camps" data-en="b. Camps" data-es="b. Campamentos" data-fr="b. Stages">b. Camps</button>
+        <button class="tab-btn" data-target="tours" data-en="c. Tours" data-es="c. Giras" data-fr="c. Tournées">c. Tours</button>
+      </div>
+
+      <!-- Tab Content Panels -->
+      <div class="tab-panel active" id="panel-terms">
+        <h3 data-en="Academy Training Terms" data-es="Ciclos de Entrenamiento de la Academia" data-fr="Trimestres d'Entraînement de l'Académie">Academy Training Terms</h3>
+        <ul class="schedule-list">
+          <li data-en="Term 1 (Jan – Mar): Pre-season conditioning & technical foundations (Tues & Thurs, 4:30 PM – 6:30 PM)"
+              data-es="Ciclo 1 (Ene – Mar): Acondicionamiento de pretemporada y fundamentos técnicos (Mar y Jue, 4:30 PM – 6:30 PM)"
+              data-fr="Trimestre 1 (Janv – Mars) : Préparation physique et bases techniques (Mar et Jeu, 16h30 – 18h30)">
+            <strong>Term 1 (Jan – Mar):</strong> Pre-season conditioning & technical foundations (Tues & Thurs, 4:30 PM – 6:30 PM)
+          </li>
+          <li data-en="Term 2 (Apr – Jul): League competition & tactical development (Tues & Thurs, 4:30 PM – 6:30 PM; Sat Matches)"
+              data-es="Ciclo 2 (Abr – Jul): Competencia de liga y desarrollo táctico (Mar y Jue, 4:30 PM – 6:30 PM; Partidos Sáb)"
+              data-fr="Trimestre 2 (Avr – Juil) : Compétition de ligue et développement tactique (Mar et Jeu, 16h30 – 18h30 ; Matchs Sam)">
+            <strong>Term 2 (Apr – Jul):</strong> League competition & tactical development (Tues & Thurs, 4:30 PM – 6:30 PM; Sat Matches)
+          </li>
+          <li data-en="Term 3 (Sep – Dec): Fall/Winter development term & showcase prep"
+              data-es="Ciclo 3 (Sep – Dic): Ciclo de desarrollo otoño/invierno y preparación para torneos"
+              data-fr="Trimestre 3 (Sept – Déc) : Développement automne/hiver et préparation aux tournois">
+            <strong>Term 3 (Sep – Dec):</strong> Fall/Winter development term & showcase prep
+          </li>
+        </ul>
+      </div>
+
+      <div class="tab-panel" id="panel-camps">
+        <h3 data-en="Seasonal & Holiday Camps" data-es="Campamentos de Temporada y Vacaciones" data-fr="Stages Saisonniers et de Vacances">Seasonal & Holiday Camps</h3>
+        <ul class="schedule-list">
+          <li data-en="Easter / Spring Skills Camp: 4-day intensive ball mastery & finishing clinic"
+              data-es="Campamento de Primavera / Semana Santa: Clínica intensiva de 4 días de control y definición"
+              data-fr="Stage de Pâques / Printemps : Stage intensif de 4 jours sur la maîtrise du ballon et la finition">
+            <strong>Easter / Spring Skills Camp:</strong> 4-day intensive ball mastery & finishing clinic
+          </li>
+          <li data-en="Summer Nido Águila Camp: Full-week official methodology camp with guest scouts/coaches"
+              data-es="Campamento de Verano Nido Águila: Semana completa con metodología oficial y visores invitados"
+              data-fr="Stage d'Été Nido Águila : Semaine complète selon la méthodologie officielle avec recruteurs invités">
+            <strong>Summer Nido Águila Camp:</strong> Full-week official methodology camp with guest scouts/coaches
+          </li>
+          <li data-en="December Winter Clinic: Small-sided games & goalkeeper specialization"
+              data-es="Clínica de Invierno (Diciembre): Juegos en espacio reducido y especialización de porteros"
+              data-fr="Stage d'Hiver (Décembre) : Jeux réduits et spécialisation des gardiens de but">
+            <strong>December Winter Clinic:</strong> Small-sided games & goalkeeper specialization
+          </li>
+        </ul>
+      </div>
+
+      <div class="tab-panel" id="panel-tours">
+        <h3 data-en="Tournaments & Tours" data-es="Torneos y Giras" data-fr="Tournois et Tournées">Tournaments & Tours</h3>
+        <ul class="schedule-list">
+          <li data-en="Nido Águila International Cup (Mexico): Annual official tournament at Club América facilities"
+              data-es="Copa Internacional Nido Águila (México): Torneo oficial anual en las instalaciones del Club América"
+              data-fr="Coupe Internationale Nido Águila (Mexique) : Tournoi officiel annuel dans les installations du Club América">
+            <strong>Nido Águila International Cup (Mexico):</strong> Annual official tournament at Club América facilities
+          </li>
+          <li data-en="Regional Youth Showcase: Competitive travel fixtures for U12–U19 squads"
+              data-es="Torneo Regional Juvenil: Partidos competitivos de viaje para categorías Sub-12 a Sub-19"
+              data-fr="Tournoi Régional des Jeunes : Rencontres compétitives à l'extérieur pour les équipes U12–U19">
+            <strong>Regional Youth Showcase:</strong> Competitive travel fixtures for U12–U19 squads
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SOCIAL (IG & FB) -->
+  <section class="section social-banner" id="social">
+    <div class="container social-inner">
+      <div>
+        <h2 data-en="Stay Connected With Nido AC Port of Spain"
+            data-es="Mantente Conectado con Nido AC Port of Spain"
+            data-fr="Restez Connecté avec Nido AC Port of Spain">
+          Stay Connected With Nido AC Port of Spain
+        </h2>
+        <p data-en="Follow match highlights, training updates, and announcements on Instagram and Facebook."
+           data-es="Sigue los mejores momentos de los partidos, entrenamientos y anuncios en Instagram y Facebook."
+           data-fr="Suivez les temps forts des matchs, les entraînements et les annonces sur Instagram et Facebook.">
+          Follow match highlights, training updates, and announcements on Instagram and Facebook.
+        </p>
+      </div>
+      <div class="social-buttons">
+        <a href="https://instagram.com" target="_blank" class="btn btn-yellow"
+           data-en="Follow on Instagram (IG)" data-es="Seguir en Instagram (IG)" data-fr="Suivre sur Instagram (IG)">
+          Follow on Instagram (IG)
+        </a>
+        <a href="https://facebook.com" target="_blank" class="btn btn-outline-white"
+           data-en="Follow on Facebook (FB)" data-es="Seguir en Facebook (FB)" data-fr="Suivre sur Facebook (FB)">
+          Follow on Facebook (FB)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. JOIN THE CLUB (Boys & Girls) -->
+  <section class="section bg-light" id="join">
+    <div class="container">
+      <h2 class="section-title" data-en="Join the Club" data-es="Únete al Club" data-fr="Rejoindre le Club">Join the Club</h2>
+      <p class="section-subtitle"
+         data-en="Boys and girls teams organized by age group and birth year. Select your division to register for tryouts."
+         data-es="Equipos varoniles y femeniles organizados por categoría y año de nacimiento. Selecciona tu rama para registrarte a visorias."
+         data-fr="Équipes masculines et féminines organisées par catégorie d'âge et année de naissance. Sélectionnez votre division pour vous inscrire aux détections.">
+        Boys and girls teams organized by age group and birth year. Select your division to register for tryouts.
+      </p>
+
+      <div class="teams-grid">
+        <!-- Boys -->
+        <div class="team-card">
+          <h3 data-en="Boys" data-es="Varonil" data-fr="Garçons">Boys</h3>
+          <div class="age-badges">
+            <span>U8 <small>2019</small></span>
+            <span>U9 <small>2018</small></span>
+            <span>U10 <small>2017</small></span>
+            <span>U11 <small>2016</small></span>
+            <span>U12 <small>2015</small></span>
+            <span>U13 <small>2014</small></span>
+            <span>U14 <small>2013</small></span>
+            <span>U15 <small>2012</small></span>
+            <span>U16 <small>2011</small></span>
+            <span>U17 <small>2010</small></span>
+            <span>U18 <small>2009</small></span>
+            <span>U19 <small>2008</small></span>
+          </div>
+          <a href="#register-form" class="btn btn-yellow"
+             data-en="Register Boys Player" data-es="Registrar Jugador" data-fr="Inscrire un Joueur">
+            Register Boys Player
+          </a>
+        </div>
+
+        <!-- Girls -->
+        <div class="team-card">
+          <h3 data-en="Girls" data-es="Femenil" data-fr="Filles">Girls</h3>
+          <div class="age-badges">
+            <span>U11 <small>2016</small></span>
+            <span>U12 <small>2015</small></span>
+            <span>U13 <small>2014</small></span>
+            <span>U14 <small>2013</small></span>
+            <span>U15 <small>2012</small></span>
+            <span>U16 <small>2011</small></span>
+            <span>U17 <small>2010</small></span>
+          </div>
+          <a href="#register-form" class="btn btn-yellow"
+             data-en="Register Girls Player" data-es="Registrar Jugadora" data-fr="Inscrire une Joueuse">
+            Register Girls Player
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Tryout / Join Form -->
+      <div class="form-box" id="register-form">
+        <h3 data-en="Player Registration Inquiry" data-es="Solicitud de Registro de Jugador" data-fr="Demande d'Inscription de Joueur">
+          Player Registration Inquiry
+        </h3>
+        <form id="join-form">
+          <div class="form-grid">
+            <input type="text"
+                   placeholder="Player Full Name"
+                   data-en-placeholder="Player Full Name"
+                   data-es-placeholder="Nombre Completo del Jugador"
+                   data-fr-placeholder="Nom Complet du Joueur"
+                   required />
+            <input type="number"
+                   placeholder="Birth Year (e.g., 2014)"
+                   data-en-placeholder="Birth Year (e.g., 2014)"
+                   data-es-placeholder="Año de Nacimiento (ej. 2014)"
+                   data-fr-placeholder="Année de Naissance (ex. 2014)"
+                   min="2006" max="2021" required />
+            <select required>
+              <option value="" data-en="Select Division..." data-es="Seleccionar Rama..." data-fr="Sélectionner la Division...">Select Division...</option>
+              <option value="boys" data-en="Boys" data-es="Varonil" data-fr="Garçons">Boys</option>
+              <option value="girls" data-en="Girls" data-es="Femenil" data-fr="Filles">Girls</option>
+            </select>
+            <input type="email"
+                   placeholder="Parent / Guardian Email"
+                   data-en-placeholder="Parent / Guardian Email"
+                   data-es-placeholder="Correo del Padre / Tutor"
+                   data-fr-placeholder="E-mail du Parent / Tuteur"
+                   required />
+          </div>
+          <button type="submit" class="btn btn-red"
+                  data-en="Submit Registration" data-es="Enviar Registro" data-fr="Envoyer l'Inscription">
+            Submit Registration
+          </button>
+          <p id="form-feedback" class="form-feedback"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. PARTNERS & SPONSORS -->
+  <section class="section" id="partners">
+    <div class="container">
+      <h2 class="section-title" data-en="Partners & Sponsors" data-es="Socios y Patrocinadores" data-fr="Partenaires et Sponsors">Partners & Sponsors</h2>
+      <p class="section-subtitle"
+         data-en="Thank you to the official partners and sponsors supporting our youth athletes."
+         data-es="Gracias a los socios y patrocinadores oficiales que apoyan a nuestros jóvenes atletas."
+         data-fr="Merci aux partenaires et sponsors officiels qui soutiennent nos jeunes athlètes.">
+        Thank you to the official partners and sponsors supporting our youth athletes.
+      </p>
+
+      <div class="sponsors-grid">
+        <div class="sponsor-slot" data-en="Official Partner Logo 1" data-es="Logo Socio Oficial 1" data-fr="Logo Partenaire Officiel 1">Official Partner Logo 1</div>
+        <div class="sponsor-slot" data-en="Sponsor Logo 2" data-es="Logo Patrocinador 2" data-fr="Logo Sponsor 2">Sponsor Logo 2</div>
+        <div class="sponsor-slot" data-en="Sponsor Logo 3" data-es="Logo Patrocinador 3" data-fr="Logo Sponsor 3">Sponsor Logo 3</div>
+        <div class="sponsor-slot" data-en="Sponsor Logo 4" data-es="Logo Patrocinador 4" data-fr="Logo Sponsor 4">Sponsor Logo 4</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Nido AC Port of Spain</p>
+      <div class="footer-links">
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+        <a href="https://facebook.com" target="_blank">Facebook</a>
+        <a href="#" data-en="Privacy Policy" data-es="Política de Privacidad" data-fr="Politique de Confidentialité">Privacy Policy</a>
+        <a href="#" data-en="Contact" data-es="Contacto" data-fr="Contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
