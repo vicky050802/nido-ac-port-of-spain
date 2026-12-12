@@ -55,6 +55,12 @@ body { font-family: var(--font-body); color: var(--text-dark); line-height: 1.6;
 .main-header { background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 100; }
 .nav-inner { display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; }
 
+.club-logo-img {
+  height: 110px;
+  width: auto;
+  display: block;
+}
+
 .logo-placeholder { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--brand-blue); font-family: var(--font-heading); font-size: 1.25rem; }
 .logo-badge { background: var(--brand-yellow); color: var(--brand-blue); padding: 5px 9px; border-radius: 6px; border: 2px solid var(--brand-blue); }
 
