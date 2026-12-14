@@ -328,7 +328,9 @@
         <h3 data-en="Player Registration Inquiry" data-es="Solicitud de Registro de Jugador" data-fr="Demande d'Inscription de Joueur">
           Player Registration Inquiry
         </h3>
-        <form id="join-form">
+        <form id="join-form" name="player-registration" method="POST" data-netlify="true">
+          <!--Required hidden input for Netlify Forms-->
+          <input type="hidden" name="form-name" value="player-registration" />
           <div class="form-grid">
             <input type="text"
                    placeholder="Player Full Name"
@@ -342,7 +344,7 @@
                    data-es-placeholder="Año de Nacimiento (ej. 2014)"
                    data-fr-placeholder="Année de Naissance (ex. 2014)"
                    min="2006" max="2021" required />
-            <select required>
+            <select name="division" required>
               <option value="" data-en="Select Division..." data-es="Seleccionar Rama..." data-fr="Sélectionner la Division...">Select Division...</option>
               <option value="boys" data-en="Boys" data-es="Varonil" data-fr="Garçons">Boys</option>
               <option value="girls" data-en="Girls" data-es="Femenil" data-fr="Filles">Girls</option>

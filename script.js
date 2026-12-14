@@ -66,8 +66,28 @@ if (langSelect) {
 const joinForm = document.getElementById('join-form');
 const feedback = document.getElementById('form-feedback');
 
-joinForm.addEventListener('submit', (e) => {
+joinForm.addEventListener('submit', async(e) => {
   e.preventDefault(); // Prevents page reload
-  feedback.textContent = 'Thank you! Your player registration inquiry has been recorded.';
-  joinForm.reset();
+  
+  const formData = new FormData(joinForm);
+  const body = new URLSearchParams(formData).toString();
+
+try {
+  const response = await fetch('/', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/x-www-form-urlencoded'
+    },
+    body
+  });
+
+  if (response.ok) {
+    feedback.textContent = formMessages[currentLang] || formMessages['en'];
+    joinForm.reset();
+  } else {
+    feedback.textContent = 'There was a problem submitting the form. Please try again.';
+  }
+} catch (error) {
+  feedback.textContent = 'Network error. Please check your connection and try again.';
+}
 });
